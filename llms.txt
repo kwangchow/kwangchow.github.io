@@ -30,7 +30,7 @@ Sean works with founders, studios, publishers and IP owners on platform and form
 - [Notes index](https://seantaylor.work/notes-index.html): a discovery index of the public notebook; [JSON data](https://seantaylor.work/notes-index.json)
 - [Notebook](https://notes.seantaylor.work/): daily public notes on games, new platforms, playable surfaces and attention
 - [Punk Provocations](https://seantaylor.work/punk-provocations/): 2026 remix of Punk Playthings
-- [After the Games Industry — 15 Theses](https://seantaylor.work/amusement-economy.html): fifteen theses in three acts — The Turn, The Shape and The Practice — on attention, participation and patronage
+- [After the Games Industry — 15 Theses](https://seantaylor.work/amusement-economy.html): fifteen theses in three acts — The Turn, The Shape and The Practice — on post-industrial playful media, where games are a subset of play, tools are cheap, distribution is everywhere and attention is the banker
 
 ## Career
 
